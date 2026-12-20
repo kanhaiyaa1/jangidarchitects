@@ -1,6 +1,6 @@
 {
- "builtAt": "2026-11-20T06:09:05.781Z",
- "buildId": "119f98c55667",
+ "builtAt": "2026-12-20T02:40:39.569Z",
+ "buildId": "c03f30b75da2",
  "pagesDir": "C:\\lance\\jangidarchitects",
  "fields": {
   "home__page-title": {
@@ -12,7 +12,7 @@
    ]
   },
   "home__page-description": {
-   "original": "Jangid Architects, Malad East: architecture, building plan approvals and BMC, MHADA, SRA, MBMC and MMRDA liaisoning across Mumbai. 100+ projects completed.",
+   "original": "Jangid Architects, Malad East: architecture, plan approvals and BMC, MHADA, SRA, MBMC, TMC, VVMC and MMRDA liaisoning across Mumbai. 100+ projects completed.",
    "kind": "text",
    "page": "home",
    "files": [
@@ -76,7 +76,7 @@
    ]
   },
   "home__strip-number4": {
-   "original": "5+",
+   "original": "7+",
    "kind": "text",
    "page": "home",
    "files": [
@@ -804,7 +804,7 @@
    ]
   },
   "about__expertise-p1": {
-   "original": "Redevelopment of old cessed buildings, from tenant and landlord coordination to approvals and completion.",
+   "original": "End-to-end consultancy for cessed building redevelopment, from feasibility, planning to statutory approvals and Occupation Certificates (OC).",
    "kind": "text",
    "page": "about",
    "files": [
@@ -828,7 +828,7 @@
    ]
   },
   "about__expertise-p2": {
-   "original": "Support for housing societies through feasibility, developer selection, the design of the new building & approvals till OC/BCC.",
+   "original": "Support Society Redevelopment through Feasibility, Developer-Side Consultancy or Self-Redevelopment, Planning, Building Approvals Till OC/BCC.",
    "kind": "text",
    "page": "about",
    "files": [
@@ -948,7 +948,7 @@
    ]
   },
   "about__expertise-p7": {
-   "original": "Integrated township layouts and master planning for peripheral Mumbai and MMR sites under MMRDA and MBMC jurisdictions.",
+   "original": "Township Layouts & Master Planning for Peripheral Mumbai, MMR, Pan-India & Global Projects.",
    "kind": "text",
    "page": "about",
    "files": [
@@ -1132,7 +1132,7 @@
    ]
   },
   "services__reg-r-abbr5": {
-   "original": "MMRDA",
+   "original": "TMC",
    "kind": "text",
    "page": "services",
    "files": [
@@ -1140,7 +1140,7 @@
    ]
   },
   "services__reg-r-name5": {
-   "original": "Mumbai Metropolitan Region Development Authority",
+   "original": "Thane Municipal Corporation",
    "kind": "text",
    "page": "services",
    "files": [
@@ -1148,6 +1148,54 @@
    ]
   },
   "services__reg-p6": {
+   "original": "Governs development in Thane city, with its own building permission, IOD/IOA, CC and OC processes.",
+   "kind": "text",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__reg-r-abbr6": {
+   "original": "VVMC",
+   "kind": "text",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__reg-r-name6": {
+   "original": "Vasai-Virar City Municipal Corporation",
+   "kind": "text",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__reg-p7": {
+   "original": "Governs development in Vasai and Virar, part of the MMR with its own building permission processes.",
+   "kind": "text",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__reg-r-abbr7": {
+   "original": "MMRDA",
+   "kind": "text",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__reg-r-name7": {
+   "original": "Mumbai Metropolitan Region Development Authority",
+   "kind": "text",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__reg-p8": {
    "original": "Regional planning authority for the broader MMR. Covers township approvals, special planning areas (SPAs), and major infrastructure projects beyond BMC limits.",
    "kind": "text",
    "page": "services",
@@ -1396,7 +1444,7 @@
    ]
   },
   "services__svc-p3": {
-   "original": "Plan approval is the most time-sensitive part of any project. Our approvals team handles submission, follow-up and rectification, and prepares the documents for BMC, MHADA, SRA, MBMC or MMRDA, whichever has jurisdiction.",
+   "original": "Plan approval is the most time-sensitive part of any project. Our approvals team handles submission, follow-up and rectification, and prepares the documents for BMC, MHADA, SRA, MBMC, TMC, VVMC or MMRDA, whichever has jurisdiction.",
    "kind": "text",
    "page": "services",
    "files": [
@@ -1516,7 +1564,7 @@
    ]
   },
   "services__svc-svc-badge3": {
-   "original": "<strong>5+</strong><span>Authorities covered</span>",
+   "original": "<strong>7+</strong><span>Authorities covered</span>",
    "kind": "html",
    "page": "services",
    "files": [
@@ -1596,7 +1644,7 @@
    ]
   },
   "services__svc-li24": {
-   "original": "<strong>MMRDA</strong>: SPA regional planning &amp; township approvals",
+   "original": "<strong>TMC</strong>: Thane city approvals",
    "kind": "html",
    "page": "services",
    "files": [
@@ -1604,6 +1652,22 @@
    ]
   },
   "services__svc-li25": {
+   "original": "<strong>VVMC</strong>: Vasai and Virar approvals",
+   "kind": "html",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__svc-li26": {
+   "original": "<strong>MMRDA</strong>: SPA regional planning &amp; township approvals",
+   "kind": "html",
+   "page": "services",
+   "files": [
+    "services.html"
+   ]
+  },
+  "services__svc-li27": {
    "original": "<strong>Environment / Fire NOC</strong>: clearance and NOC coordination",
    "kind": "html",
    "page": "services",
@@ -1659,7 +1723,7 @@
     "services.html"
    ]
   },
-  "services__svc-li26": {
+  "services__svc-li28": {
    "original": "Society meeting support & resolution drafting",
    "kind": "text",
    "page": "services",
@@ -1667,7 +1731,7 @@
     "services.html"
    ]
   },
-  "services__svc-li27": {
+  "services__svc-li29": {
    "original": "Developer selection assistance & DA review",
    "kind": "text",
    "page": "services",
@@ -1675,7 +1739,7 @@
     "services.html"
    ]
   },
-  "services__svc-li28": {
+  "services__svc-li30": {
    "original": "Cessed building & MHADA Society redevelopment",
    "kind": "text",
    "page": "services",
@@ -1683,7 +1747,7 @@
     "services.html"
    ]
   },
-  "services__svc-li29": {
+  "services__svc-li31": {
    "original": "SRA scheme redevelopment (slum rehabilitation)",
    "kind": "text",
    "page": "services",
@@ -1691,7 +1755,7 @@
     "services.html"
    ]
   },
-  "services__svc-li30": {
+  "services__svc-li32": {
    "original": "Cluster redevelopment feasibility & approvals",
    "kind": "text",
    "page": "services",
@@ -1699,7 +1763,7 @@
     "services.html"
    ]
   },
-  "services__svc-li31": {
+  "services__svc-li33": {
    "original": "Transit accommodation planning",
    "kind": "text",
    "page": "services",
@@ -1707,7 +1771,7 @@
     "services.html"
    ]
   },
-  "services__svc-li32": {
+  "services__svc-li34": {
    "original": "FSI & TDR utilisation strategy",
    "kind": "text",
    "page": "services",
@@ -1715,7 +1779,7 @@
     "services.html"
    ]
   },
-  "services__svc-li33": {
+  "services__svc-li35": {
    "original": "New building design & approval post-demolition",
    "kind": "text",
    "page": "services",
@@ -1723,7 +1787,7 @@
     "services.html"
    ]
   },
-  "services__svc-li34": {
+  "services__svc-li36": {
    "original": "Contractor selection & tender evaluation support",
    "kind": "text",
    "page": "services",
@@ -1731,7 +1795,7 @@
     "services.html"
    ]
   },
-  "services__svc-li35": {
+  "services__svc-li37": {
    "original": "Quality monitoring & progress reporting",
    "kind": "text",
    "page": "services",
@@ -1739,7 +1803,7 @@
     "services.html"
    ]
   },
-  "services__svc-li36": {
+  "services__svc-li38": {
    "original": "Approval compliance checks against sanctioned plans, CC conditions & stage clearances",
    "kind": "text",
    "page": "services",
@@ -1747,7 +1811,7 @@
     "services.html"
    ]
   },
-  "services__svc-li37": {
+  "services__svc-li39": {
    "original": "DCPR Regulation expertise",
    "kind": "text",
    "page": "services",
@@ -1803,7 +1867,7 @@
     "services.html"
    ]
   },
-  "services__svc-li38": {
+  "services__svc-li40": {
    "original": "Site analysis & verification",
    "kind": "text",
    "page": "services",
@@ -1811,7 +1875,7 @@
     "services.html"
    ]
   },
-  "services__svc-li39": {
+  "services__svc-li41": {
    "original": "DP Reservations & zoning status report",
    "kind": "text",
    "page": "services",
@@ -1819,7 +1883,7 @@
     "services.html"
    ]
   },
-  "services__svc-li40": {
+  "services__svc-li42": {
    "original": "FSI, TDR & premium FSI calculations",
    "kind": "text",
    "page": "services",
@@ -1827,7 +1891,7 @@
     "services.html"
    ]
   },
-  "services__svc-li41": {
+  "services__svc-li43": {
    "original": "Buildable area & configuration options",
    "kind": "text",
    "page": "services",
@@ -1835,7 +1899,7 @@
     "services.html"
    ]
   },
-  "services__svc-li42": {
+  "services__svc-li44": {
    "original": "Setback, height & parking norms compliance",
    "kind": "text",
    "page": "services",
@@ -1843,7 +1907,7 @@
     "services.html"
    ]
   },
-  "services__svc-li43": {
+  "services__svc-li45": {
    "original": "Applicable authority identification",
    "kind": "text",
    "page": "services",
@@ -1851,7 +1915,7 @@
     "services.html"
    ]
   },
-  "services__svc-li44": {
+  "services__svc-li46": {
    "original": "Estimated approval timeline & process roadmap",
    "kind": "text",
    "page": "services",
@@ -1859,7 +1923,7 @@
     "services.html"
    ]
   },
-  "services__svc-li45": {
+  "services__svc-li47": {
    "original": "Written feasibility report",
    "kind": "text",
    "page": "services",
@@ -1915,7 +1979,7 @@
     "services.html"
    ]
   },
-  "services__svc-li46": {
+  "services__svc-li48": {
    "original": "Space planning & layout design",
    "kind": "text",
    "page": "services",
@@ -1923,7 +1987,7 @@
     "services.html"
    ]
   },
-  "services__svc-li47": {
+  "services__svc-li49": {
    "original": "Interior concept & mood board development",
    "kind": "text",
    "page": "services",
@@ -1931,7 +1995,7 @@
     "services.html"
    ]
   },
-  "services__svc-li48": {
+  "services__svc-li50": {
    "original": "Furniture, fixture & finish (FF&E) selection",
    "kind": "text",
    "page": "services",
@@ -1939,7 +2003,7 @@
     "services.html"
    ]
   },
-  "services__svc-li49": {
+  "services__svc-li51": {
    "original": "False ceiling, flooring & wall treatment design",
    "kind": "text",
    "page": "services",
@@ -1947,7 +2011,7 @@
     "services.html"
    ]
   },
-  "services__svc-li50": {
+  "services__svc-li52": {
    "original": "Modular kitchen & wardrobe design",
    "kind": "text",
    "page": "services",
@@ -1955,7 +2019,7 @@
     "services.html"
    ]
   },
-  "services__svc-li51": {
+  "services__svc-li53": {
    "original": "Electrical & lighting plan coordination",
    "kind": "text",
    "page": "services",
@@ -1963,7 +2027,7 @@
     "services.html"
    ]
   },
-  "services__svc-li52": {
+  "services__svc-li54": {
    "original": "Site execution & contractor management",
    "kind": "text",
    "page": "services",
@@ -1971,7 +2035,7 @@
     "services.html"
    ]
   },
-  "services__svc-li53": {
+  "services__svc-li55": {
    "original": "Handover with punch list sign-off",
    "kind": "text",
    "page": "services",
@@ -2084,7 +2148,7 @@
    ]
   },
   "services__process-p4": {
-   "original": "Documents, submission and follow-up with BMC, MHADA, SRA, MBMC or MMRDA.",
+   "original": "Documents, submission and follow-up with BMC, MHADA, SRA, MBMC, TMC, VVMC or MMRDA.",
    "kind": "text",
    "page": "services",
    "files": [
@@ -2172,7 +2236,7 @@
    ]
   },
   "areas__ar-p2": {
-   "original": "Every approval file is handled by the office that has jurisdiction over the site. Our team knows the process at BMC, MBMC, MHADA, SRA and MMRDA, and follows each file until the approval is issued.",
+   "original": "Every approval file is handled by the office that has jurisdiction over the site. Our team knows the process at BMC, MBMC, TMC, VVMC, MHADA, SRA and MMRDA, and follows each file until the approval is issued.",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2484,7 +2548,7 @@
    ]
   },
   "areas__ar-3-p2": {
-   "original": "Greater Mumbai, including Malad, Borivali, Andheri, Goregaon and the island city. IOD/IOA, CC and OC.",
+   "original": "Covers Greater Mumbai. All IOD/IOA, CC, and OC/BCC for Mumbai city and suburbs falls under BMC jurisdiction.",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2508,7 +2572,7 @@
    ]
   },
   "areas__ar-3-p3": {
-   "original": "Mira Road and Bhayander. Building permission files.",
+   "original": "Governs development in Mira Road and Bhayander, part of the MMR with its own building permission processes.",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2516,7 +2580,7 @@
    ]
   },
   "areas__ar-3-ar-abbr3": {
-   "original": "MHADA",
+   "original": "TMC",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2524,7 +2588,7 @@
    ]
   },
   "areas__ar-3-ar-name3": {
-   "original": "Maharashtra Housing & Area Development Authority",
+   "original": "Thane Municipal Corporation",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2532,7 +2596,7 @@
    ]
   },
   "areas__ar-3-p4": {
-   "original": "MHADA colony redevelopment and lottery housing approvals.",
+   "original": "Governs development in Thane city, with its own building permission, IOD/IOA, CC and OC processes.",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2540,7 +2604,7 @@
    ]
   },
   "areas__ar-3-ar-abbr4": {
-   "original": "SRA",
+   "original": "VVMC",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2548,7 +2612,7 @@
    ]
   },
   "areas__ar-3-ar-name4": {
-   "original": "Slum Rehabilitation Authority",
+   "original": "Vasai-Virar City Municipal Corporation",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2556,7 +2620,7 @@
    ]
   },
   "areas__ar-3-p5": {
-   "original": "Scheme registration, approvals and transit accommodation for SRA projects.",
+   "original": "Governs development in Vasai and Virar, part of the MMR with its own building permission processes.",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2564,7 +2628,7 @@
    ]
   },
   "areas__ar-3-ar-abbr5": {
-   "original": "MMRDA",
+   "original": "MHADA",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2572,7 +2636,7 @@
    ]
   },
   "areas__ar-3-ar-name5": {
-   "original": "Mumbai Metropolitan Region Development Authority",
+   "original": "Maharashtra Housing & Area Development Authority",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -2580,7 +2644,55 @@
    ]
   },
   "areas__ar-3-p6": {
-   "original": "Regional planning and township approvals across the MMR.",
+   "original": "Manages MHADA Society redevelopment, Cluster housing Development and rehabilitation schemes across Maharashtra.",
+   "kind": "text",
+   "page": "areas",
+   "files": [
+    "areas-we-serve.html"
+   ]
+  },
+  "areas__ar-3-ar-abbr6": {
+   "original": "SRA",
+   "kind": "text",
+   "page": "areas",
+   "files": [
+    "areas-we-serve.html"
+   ]
+  },
+  "areas__ar-3-ar-name6": {
+   "original": "Slum Rehabilitation Authority",
+   "kind": "text",
+   "page": "areas",
+   "files": [
+    "areas-we-serve.html"
+   ]
+  },
+  "areas__ar-3-p7": {
+   "original": "Regulates slum redevelopment schemes: scheme Acceptance, project approvals, transit accommodation and maximise sale component in planning.",
+   "kind": "text",
+   "page": "areas",
+   "files": [
+    "areas-we-serve.html"
+   ]
+  },
+  "areas__ar-3-ar-abbr7": {
+   "original": "MMRDA",
+   "kind": "text",
+   "page": "areas",
+   "files": [
+    "areas-we-serve.html"
+   ]
+  },
+  "areas__ar-3-ar-name7": {
+   "original": "Mumbai Metropolitan Region Development Authority",
+   "kind": "text",
+   "page": "areas",
+   "files": [
+    "areas-we-serve.html"
+   ]
+  },
+  "areas__ar-3-p8": {
+   "original": "Regional planning authority for the broader MMR. Covers township approvals, special planning areas (SPAs), and major infrastructure projects beyond BMC limits.",
    "kind": "text",
    "page": "areas",
    "files": [
@@ -3676,7 +3788,7 @@
    ]
   },
   "clients__achievement-number4": {
-   "original": "5+",
+   "original": "7+",
    "kind": "text",
    "page": "clients",
    "files": [
@@ -3852,7 +3964,7 @@
    ]
   },
   "careers__careers-c-text1": {
-   "original": "We are an architecture and liaisoning practice in Malad, Mumbai. Our team works on residential, commercial, SRA and township projects, along with approvals from BMC, MHADA, SRA, MBMC and MMRDA.",
+   "original": "We are an architecture and liaisoning practice in Malad, Mumbai. Our team works on residential, commercial, SRA and township projects, along with approvals from BMC, MHADA, SRA, MBMC, TMC, VVMC and MMRDA.",
    "kind": "text",
    "page": "careers",
    "files": [
@@ -4380,7 +4492,7 @@
    ]
   },
   "article__article-p7": {
-   "original": "A good plan is only half of the work. The other half is following the file through each department. At Jangid Architects we prepare the plans as per DCPR 2034, submit them, answer the scrutiny remarks and follow up with BMC, MHADA, SRA, MBMC and MMRDA, depending on the project. Our team in Malad has handled approvals for residential, commercial, redevelopment and township projects across Mumbai for over twenty years. You can read more about our <a class=\"jg-inline\" href=\"services.html#building-plan-approvals\">building plan approval service</a>.",
+   "original": "A good plan is only half of the work. The other half is following the file through each department. At Jangid Architects we prepare the plans as per DCPR 2034, submit them, answer the scrutiny remarks and follow up with BMC, MHADA, SRA, MBMC, TMC, VVMC and MMRDA, depending on the project. Our team in Malad has handled approvals for residential, commercial, redevelopment and township projects across Mumbai for over twenty years. You can read more about our <a class=\"jg-inline\" href=\"services.html#building-plan-approvals\">building plan approval service</a>.",
    "kind": "html",
    "page": "article",
    "files": [
@@ -4948,7 +5060,7 @@
    ]
   },
   "shared__footer-a11": {
-   "original": "BMC Liaisoning",
+   "original": "BMC Approvals",
    "kind": "text",
    "page": "shared",
    "files": [
@@ -4984,7 +5096,7 @@
    ]
   },
   "shared__footer-a13": {
-   "original": "SRA Liaisoning",
+   "original": "TMC Approvals",
    "kind": "text",
    "page": "shared",
    "files": [
@@ -5002,7 +5114,7 @@
    ]
   },
   "shared__footer-a14": {
-   "original": "Redevelopment Consultancy",
+   "original": "VVMC Approvals",
    "kind": "text",
    "page": "shared",
    "files": [
@@ -5020,7 +5132,7 @@
    ]
   },
   "shared__footer-a15": {
-   "original": "Interior Design",
+   "original": "SRA Approvals",
    "kind": "text",
    "page": "shared",
    "files": [
@@ -5038,6 +5150,42 @@
    ]
   },
   "shared__footer-a16": {
+   "original": "Redevelopment Consultancy",
+   "kind": "text",
+   "page": "shared",
+   "files": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "areas-we-serve.html",
+    "projects.html",
+    "clients.html",
+    "contact.html",
+    "careers.html",
+    "blog.html",
+    "blog-building-plan-approval-mumbai.html",
+    "404.html"
+   ]
+  },
+  "shared__footer-a17": {
+   "original": "Interior Design",
+   "kind": "text",
+   "page": "shared",
+   "files": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "areas-we-serve.html",
+    "projects.html",
+    "clients.html",
+    "contact.html",
+    "careers.html",
+    "blog.html",
+    "blog-building-plan-approval-mumbai.html",
+    "404.html"
+   ]
+  },
+  "shared__footer-a18": {
    "original": "Development Permissions",
    "kind": "text",
    "page": "shared",
