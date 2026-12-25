@@ -15,6 +15,8 @@ RewriteRule ^ https://jangidarchitects.com%{REQUEST_URI} [L,R=301]
 # Make sure modern image types are served with the right type
 <IfModule mod_mime.c>
 AddType image/webp .webp
+AddType image/x-icon .ico
+AddType application/manifest+json .webmanifest
 </IfModule>
 
 # Smaller downloads
